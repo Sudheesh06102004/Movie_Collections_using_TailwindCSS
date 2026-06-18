@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-900 h-screen flex justify-center items-center">
+    <div class="bg-sky-800 p-6 rounded shadow-lg w-80">
+        <div>
+            <table class="text-white p-4 items-center w-full">
+                <tr>
+                    <td><label class="text-sm">Email</label></td>
+                </tr>
+                <tr>
+                    <td><input type="email" class="border rounded h-8 p-2 focus:outline-none focus:ring-1  w-full"></td>
+                </tr>
+            
+                <tr>
+                    <td><label class="text-sm">Password</label></td>
+                </tr>
+                <tr>
+                    <td><input type="password" class="border rounded h-8 p-2 focus:outline-none focus:ring-1  w-full"></td>
+                </tr>
+            </table>    
+        </div>
+        <br>
+        <div>
+                <button onclick="window.location.href='index.html'" class="bg-gray-900 w-full text-white hover:bg-gray-800 rounded p-1">Login</button>
+        </div>
+    </div>
+</body>
+</html>
